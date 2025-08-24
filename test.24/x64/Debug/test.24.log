@@ -1,0 +1,6 @@
+﻿  test.c
+D:\C语言CODE\test.24\test.24\test.c(22,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      D:\C语言CODE\test.24\test.24\test.c(22,9):
+      请考虑在格式字符串中使用“%zd”
+  
+  test.24.vcxproj -> D:\C语言CODE\test.24\x64\Debug\test.24.exe
